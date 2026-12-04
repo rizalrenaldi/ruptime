@@ -5,7 +5,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.satubitcoin.com.ico",
     "slug": "1bitcoin",
     "status": "down",
-    "uptime": "51.98%",
+    "uptime": "51.96%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -16,7 +16,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-03": 1351,
+      "2026-12-04": 709,
+      "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
@@ -379,8 +380,7 @@
       "2025-12-08": 1440,
       "2025-12-07": 1440,
       "2025-12-06": 1440,
-      "2025-12-05": 1440,
-      "2025-12-04": 1440
+      "2025-12-05": 1440
     }
   },
   {
@@ -395,10 +395,10 @@
     "uptimeMonth": "98.39%",
     "uptimeYear": "98.37%",
     "time": 770,
-    "timeDay": 444,
-    "timeWeek": 496,
-    "timeMonth": 716,
-    "timeYear": 779,
+    "timeDay": 418,
+    "timeWeek": 522,
+    "timeMonth": 683,
+    "timeYear": 781,
     "dailyMinutesDown": {
       "2026-03-21": 70,
       "2026-03-23": 77,
@@ -456,11 +456,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.39%",
     "uptimeYear": "99.86%",
-    "time": 1348,
-    "timeDay": 225,
-    "timeWeek": 367,
-    "timeMonth": 645,
-    "timeYear": 1164,
+    "time": 1347,
+    "timeDay": 487,
+    "timeWeek": 408,
+    "timeMonth": 646,
+    "timeYear": 1161,
     "dailyMinutesDown": {
       "2026-01-08": 26,
       "2026-11-13": 443,
@@ -477,11 +477,11 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "58.01%",
+    "uptimeYear": "58.16%",
     "time": 275,
-    "timeDay": 833,
-    "timeWeek": 465,
-    "timeMonth": 495,
+    "timeDay": 547,
+    "timeWeek": 443,
+    "timeMonth": 476,
     "timeYear": 315,
     "dailyMinutesDown": {
       "2026-05-06": 285,
@@ -636,8 +636,7 @@
       "2025-12-08": 1440,
       "2025-12-07": 1440,
       "2025-12-06": 1440,
-      "2025-12-05": 1440,
-      "2025-12-04": 1440
+      "2025-12-05": 1440
     }
   }
 ]
