@@ -5,7 +5,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.satubitcoin.com.ico",
     "slug": "1bitcoin",
     "status": "down",
-    "uptime": "51.87%",
+    "uptime": "51.84%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -16,7 +16,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-08": 529,
+      "2026-12-09": 493,
+      "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
@@ -379,8 +380,7 @@
       "2025-12-13": 1440,
       "2025-12-12": 1440,
       "2025-12-11": 1440,
-      "2025-12-10": 1440,
-      "2025-12-09": 1440
+      "2025-12-10": 1440
     }
   },
   {
@@ -394,11 +394,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.39%",
     "uptimeYear": "98.37%",
-    "time": 776,
-    "timeDay": 252,
-    "timeWeek": 502,
-    "timeMonth": 637,
-    "timeYear": 781,
+    "time": 775,
+    "timeDay": 607,
+    "timeWeek": 528,
+    "timeMonth": 610,
+    "timeYear": 783,
     "dailyMinutesDown": {
       "2026-03-21": 70,
       "2026-03-23": 77,
@@ -456,11 +456,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.39%",
     "uptimeYear": "99.86%",
-    "time": 1333,
-    "timeDay": 192,
-    "timeWeek": 383,
-    "timeMonth": 535,
-    "timeYear": 1149,
+    "time": 1331,
+    "timeDay": 652,
+    "timeWeek": 426,
+    "timeMonth": 545,
+    "timeYear": 1146,
     "dailyMinutesDown": {
       "2026-01-08": 26,
       "2026-11-13": 443,
@@ -473,16 +473,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/fontsss.com.ico",
     "slug": "fontsss",
     "status": "up",
-    "uptime": "85.34%",
+    "uptime": "85.35%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "59.22%",
-    "time": 277,
-    "timeDay": 275,
-    "timeWeek": 419,
-    "timeMonth": 461,
-    "timeYear": 318,
+    "uptimeYear": "59.49%",
+    "time": 278,
+    "timeDay": 355,
+    "timeWeek": 424,
+    "timeMonth": 449,
+    "timeYear": 319,
     "dailyMinutesDown": {
       "2026-05-06": 285,
       "2026-05-05": 1440,
@@ -631,8 +631,7 @@
       "2025-12-13": 1440,
       "2025-12-12": 1440,
       "2025-12-11": 1440,
-      "2025-12-10": 1440,
-      "2025-12-09": 1440
+      "2025-12-10": 1440
     }
   }
 ]
