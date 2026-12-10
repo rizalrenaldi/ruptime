@@ -5,7 +5,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.satubitcoin.com.ico",
     "slug": "1bitcoin",
     "status": "down",
-    "uptime": "51.84%",
+    "uptime": "51.81%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -16,7 +16,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-09": 493,
+      "2026-12-10": 707,
+      "2026-12-09": 1440,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
@@ -379,8 +380,7 @@
       "2025-12-14": 1440,
       "2025-12-13": 1440,
       "2025-12-12": 1440,
-      "2025-12-11": 1440,
-      "2025-12-10": 1440
+      "2025-12-11": 1440
     }
   },
   {
@@ -395,9 +395,9 @@
     "uptimeMonth": "98.39%",
     "uptimeYear": "98.37%",
     "time": 775,
-    "timeDay": 607,
-    "timeWeek": 528,
-    "timeMonth": 610,
+    "timeDay": 325,
+    "timeWeek": 447,
+    "timeMonth": 574,
     "timeYear": 783,
     "dailyMinutesDown": {
       "2026-03-21": 70,
@@ -456,11 +456,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.39%",
     "uptimeYear": "99.86%",
-    "time": 1331,
-    "timeDay": 652,
-    "timeWeek": 426,
-    "timeMonth": 545,
-    "timeYear": 1146,
+    "time": 1328,
+    "timeDay": 203,
+    "timeWeek": 405,
+    "timeMonth": 541,
+    "timeYear": 1142,
     "dailyMinutesDown": {
       "2026-01-08": 26,
       "2026-11-13": 443,
@@ -477,11 +477,11 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "59.49%",
+    "uptimeYear": "59.81%",
     "time": 278,
-    "timeDay": 355,
-    "timeWeek": 424,
-    "timeMonth": 449,
+    "timeDay": 349,
+    "timeWeek": 416,
+    "timeMonth": 451,
     "timeYear": 319,
     "dailyMinutesDown": {
       "2026-05-06": 285,
@@ -630,8 +630,7 @@
       "2025-12-14": 1440,
       "2025-12-13": 1440,
       "2025-12-12": 1440,
-      "2025-12-11": 1440,
-      "2025-12-10": 1440
+      "2025-12-11": 1440
     }
   }
 ]
