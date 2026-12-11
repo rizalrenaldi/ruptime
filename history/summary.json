@@ -16,7 +16,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-11": 713,
+      "2026-12-11": 751,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
@@ -390,10 +390,10 @@
     "slug": "signal-supply",
     "status": "down",
     "uptime": "99.71%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.39%",
-    "uptimeYear": "98.38%",
+    "uptimeDay": "97.33%",
+    "uptimeWeek": "99.62%",
+    "uptimeMonth": "98.30%",
+    "uptimeYear": "98.37%",
     "time": 775,
     "timeDay": 0,
     "timeWeek": 456,
@@ -443,7 +443,7 @@
       "2026-05-19": 65,
       "2026-11-13": 443,
       "2026-11-12": 263,
-      "2026-12-11": 0
+      "2026-12-11": 38
     }
   },
   {
@@ -478,7 +478,7 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "60.08%",
+    "uptimeYear": "60.09%",
     "time": 279,
     "timeDay": 314,
     "timeWeek": 364,
