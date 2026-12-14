@@ -5,7 +5,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.satubitcoin.com.ico",
     "slug": "1bitcoin",
     "status": "down",
-    "uptime": "51.74%",
+    "uptime": "51.71%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -16,7 +16,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-13": 630,
+      "2026-12-14": 674,
+      "2026-12-13": 1440,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
@@ -379,8 +380,7 @@
       "2025-12-18": 1440,
       "2025-12-17": 1440,
       "2025-12-16": 1440,
-      "2025-12-15": 1440,
-      "2025-12-14": 1440
+      "2025-12-15": 1440
     }
   },
   {
@@ -394,11 +394,11 @@
     "uptimeWeek": "90.37%",
     "uptimeMonth": "97.78%",
     "uptimeYear": "98.19%",
-    "time": 773,
-    "timeDay": 327,
-    "timeWeek": 416,
-    "timeMonth": 567,
-    "timeYear": 784,
+    "time": 772,
+    "timeDay": 278,
+    "timeWeek": 350,
+    "timeMonth": 557,
+    "timeYear": 772,
     "dailyMinutesDown": {
       "2026-03-21": 34,
       "2026-03-23": 77,
@@ -459,10 +459,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.86%",
     "time": 1320,
-    "timeDay": 430,
-    "timeWeek": 358,
-    "timeMonth": 504,
-    "timeYear": 1133,
+    "timeDay": 1116,
+    "timeWeek": 468,
+    "timeMonth": 530,
+    "timeYear": 1132,
     "dailyMinutesDown": {
       "2026-01-08": 26,
       "2026-11-13": 443,
@@ -479,12 +479,12 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "60.61%",
-    "time": 279,
-    "timeDay": 418,
-    "timeWeek": 403,
-    "timeMonth": 435,
-    "timeYear": 321,
+    "uptimeYear": "60.90%",
+    "time": 280,
+    "timeDay": 530,
+    "timeWeek": 380,
+    "timeMonth": 441,
+    "timeYear": 322,
     "dailyMinutesDown": {
       "2026-05-06": 285,
       "2026-05-05": 1440,
@@ -628,8 +628,7 @@
       "2025-12-18": 1440,
       "2025-12-17": 1440,
       "2025-12-16": 1440,
-      "2025-12-15": 1440,
-      "2025-12-14": 1440
+      "2025-12-15": 1440
     }
   }
 ]
